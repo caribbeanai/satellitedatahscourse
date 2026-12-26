@@ -26,7 +26,7 @@ The original notebooks now show an interpretation note. Further live-data and ev
 ## Reproduce
 
 ```bash
-python -m pip install -r requirements-lock.txt
+python -m pip install --require-hashes --only-binary=:all: -r requirements-lock.txt
 python -m pytest -q
 python scripts/validate_extension.py
 ```

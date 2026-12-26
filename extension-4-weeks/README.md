@@ -31,12 +31,12 @@ These optional labs fit after the measurement, forecast and public decision less
 
 ## Run locally
 
-From the repository root, use Python 3.11 or 3.12:
+Run these commands from the repository root with Python 3.12 or an up-to-date Python 3.11 release (at least 3.11.5).
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-lock.txt
+python -m pip install --require-hashes --only-binary=:all: -r requirements-lock.txt
 python -m jupyterlab
 ```
 

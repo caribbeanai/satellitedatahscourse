@@ -27,14 +27,16 @@ Allow one three-hour class plus approximately three hours of independent work ea
 
 ## Run the materials
 
-Use Python 3.11 or 3.12. From a local checkout:
+Use Python 3.12 or an up-to-date Python 3.11 release (at least 3.11.5). Run the commands below from a local checkout.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-lock.txt
+python -m pip install --require-hashes --only-binary=:all: -r requirements-lock.txt
 python -m jupyterlab
 ```
+
+On Apple Silicon, use macOS 14 or later for the prebuilt wheels. If a hash or wheel check fails, stop and check the interpreter and platform before continuing.
 
 On Windows activate with `.venv\Scripts\activate`. [Colab links and setup guidance](extension-4-weeks/README.md) cover the four core labs and the three optional physics labs. Their default examples use explicitly synthetic teaching data and run without live requests after installation. Each lab includes an investigation that asks students to change inputs and explain the result.
 
