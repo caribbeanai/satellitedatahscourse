@@ -1,5 +1,7 @@
 # Eyes in the Sky: Satellite Data Analysis for Jamaica
 
+<img src="assets/eyes-in-the-sky-cover.png" alt="Eyes in the Sky cover by Adrian Dunkley" width="360" />
+
 **Prepared by Adrian Dunkley, Physicist, Climate Studies Group, Mona.**
 
 Satellite-data teaching materials for Jamaican students, with the original one-day workshop and an additional four-week course. Students investigate vegetation, open water, candidate storm change, solar resources and temperature, then learn to document data quality, quantify sensitivity and evaluate forecasts.
