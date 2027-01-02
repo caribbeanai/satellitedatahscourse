@@ -1,5 +1,7 @@
 # Student notebooks
 
+*By Adrian Dunkley*
+
 The four notebooks worked through during the Eyes in the Sky class.
 
 Each one is a **student edition**: cells marked **YOUR TURN** have gaps to

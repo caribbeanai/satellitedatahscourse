@@ -1,6 +1,18 @@
+<p align="center"><img src="assets/eyes-in-the-sky-cover.png" alt="Eyes in the Sky cover by Adrian Dunkley" width="310" /></p>
+
 # Eyes in the Sky: Satellite Data Analysis for Jamaica
 
-<img src="assets/eyes-in-the-sky-cover.png" alt="Eyes in the Sky cover by Adrian Dunkley" width="360" />
+By [Adrian Dunkley](https://adriandunkley.net/)
+
+## Table of contents
+
+[Workshop and four-week course](#start-here) · [Run the materials](#run-the-materials) · [Validation](#code-data-and-validation) · [Original workshop](#original-workshop-links)
+
+### [What changed on the farm?](field-course/README.md)
+
+A map caption claims that half a crop was destroyed. Use two dates of practice satellite data from a Jamaican classroom case to find out what the measurements support.
+
+[Worksheet](field-course/lab-sheet.md) · [Notebook](field-course/practice.ipynb) · [Python](field-course/practice.py)
 
 **Prepared by Adrian Dunkley, Physicist, Climate Studies Group, Mona.**
 
@@ -65,3 +77,7 @@ Index thresholds identify candidate spectral patterns. They do not independently
 ## Citation and licence
 
 Use [CITATION.cff](CITATION.cff) to credit Adrian Dunkley. Original materials remain under the [MIT licence](LICENSE).
+
+## Citation and editions
+
+[Cite this book](CITATION.cff) · [Attribution and integrity checks](ATTRIBUTION.md) · [DUNKLEY book directory](https://github.com/caribbeanai/The-AI-Playbook/blob/main/BOOKS.md)

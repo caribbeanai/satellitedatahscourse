@@ -62,4 +62,6 @@ flowchart TD
     E --> F
 ```
 
+[<img src="../../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/caribbeanai/satellitedatahscourse"/>](https://github.com/caribbeanai/satellitedatahscourse)
+
 This diagram describes the measurement procedure, not a validated outcome.

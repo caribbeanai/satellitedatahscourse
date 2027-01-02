@@ -1,3 +1,4 @@
+# Author: Adrian Dunkley
 cff-version: 1.2.0
 message: "Please cite these teaching materials when reusing them."
 type: software
@@ -9,6 +10,4 @@ authors:
 repository-code: "https://github.com/caribbeanai/satellitedatahscourse"
 url: "https://github.com/caribbeanai/satellitedatahscourse"
 license: MIT
-version: 1.1.0
-date-released: 2026-10-25
-abstract: "Original satellite-data workshop and an additional four-week course with lectures, executable laboratories, assessments and reproducible Python tools."
+abstract: "Original satellite-data workshop and an additional four-week course with lectures, executable laboratories, assessments, reproducible Python tools and a two-date vegetation field exercise."

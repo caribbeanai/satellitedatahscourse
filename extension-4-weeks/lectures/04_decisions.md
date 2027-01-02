@@ -58,4 +58,6 @@ flowchart TD
     E -->|No| G["Targeted data collection or inspection"]
 ```
 
+[<img src="../../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/caribbeanai/satellitedatahscourse"/>](https://github.com/caribbeanai/satellitedatahscourse)
+
 The appropriate decision can be to obtain better evidence.

@@ -1,0 +1,212 @@
+{
+  "author": "Adrian Dunkley",
+  "repository": "https://github.com/caribbeanai/satellitedatahscourse",
+  "edition": "2027-01-02",
+  "base_revision": "f0acaa4d1b70df54dd45016633166598d6fcc93a",
+  "files": {
+    ".github/workflows/course-checks.yml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "cd88e265bfb5b0d4be26b138e78af591cf5024a7"
+    },
+    ".gitignore": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a7cfc517d2642b14a506be5c5f9b7928cb458075"
+    },
+    "CITATION.cff": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b2471ed23621db1c93b193ed90421138b87de151f96b92a16c0803cc1ac976b0"
+    },
+    "LICENSE": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "cafc4461108a66b670bcfb762c33536b1507d846"
+    },
+    "README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "fd14823f429924b08cce00304e8725799c7d6f39454d873e70c5c722c9ba7995"
+    },
+    "assets/eyes-in-the-sky-cover.png": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "33e5d10daf406584dc553876b84bdffc702cbda5"
+    },
+    "challenges/Challenge_A_Storm_Bill.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "62acd45a81bcdcdb5f4ce41cddefcc34ce0cf141"
+    },
+    "challenges/Challenge_B_Solar_Scout.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "27d833fdde96d659eec756a541a8ed8ca1643ef3"
+    },
+    "challenges/Challenge_C_Green_Score.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "0be14de5b39ea601db651b1bf304abdd0ab143ff"
+    },
+    "challenges/README.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "1164765c788d2472735a62d017ad86bcc2e8c0ec"
+    },
+    "extension-4-weeks/ASSESSMENT.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "60f7ee80d12848f6053150dd7d7f33c2e246574d"
+    },
+    "extension-4-weeks/README.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "6eeb9b0a20a4711133c29585d3353c9a7e5d58a7"
+    },
+    "extension-4-weeks/REVIEW.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d0f8e0afd2986f5652fb8875154caf4e235c1b04"
+    },
+    "extension-4-weeks/SOURCES.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "88474a0588dc7489cecbc915e31fb7c4520d83d4"
+    },
+    "extension-4-weeks/VALIDATION.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "44de467bf20a62694a20961516fd2c190346cb03"
+    },
+    "extension-4-weeks/instructor/GUIDE.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "21ba9ab544b7d394b0e616100bd11abd832e2394"
+    },
+    "extension-4-weeks/instructor/PHYSICS.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "04d49ef5d446a046b407de45f81387b8a1cf32f7"
+    },
+    "extension-4-weeks/lectures/01_measurement.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "7b5625ac968eb321861d534eeddb05f74dadb2c4f163a26c798adf92c958eeed"
+    },
+    "extension-4-weeks/lectures/02_change.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "fabe7c9725623111425625de9501648d5539275b"
+    },
+    "extension-4-weeks/lectures/03_forecasting.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c6aeb076669ae2fe4c25f84b62711b325ad576b49e8f35b94e3bba81edf3a585"
+    },
+    "extension-4-weeks/lectures/04_decisions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d9e4feec4a7782289c1cff9f4f02e84010bd3fa03f1727a926f54f75a6d22442"
+    },
+    "extension-4-weeks/notebooks/05_quality_and_measurement.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "fcac07a0d6e67d8fb3be8f536e4e625a85d79056"
+    },
+    "extension-4-weeks/notebooks/06_change_and_uncertainty.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a9c029f1d7dc98c2cea4f670674114d6ad2c18c1"
+    },
+    "extension-4-weeks/notebooks/07_forecasts_and_validation.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "2c923acd00fb7ff4fa1bb830ab8a44abf1abe40e"
+    },
+    "extension-4-weeks/notebooks/08_capstone_and_reproducibility.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d064a03a2aedcb9d70ef865a153fc80dd5506da3"
+    },
+    "extension-4-weeks/notebooks/09_infrared_physics.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "5cbababe67ed21ac3f710ebb11fe1d88cf222ccf"
+    },
+    "extension-4-weeks/notebooks/10_rainfall_and_runoff.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "05b34caf1c640641469041114b82245858fa6456"
+    },
+    "extension-4-weeks/notebooks/11_advection_and_forecast_limits.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "effd560306a7e02257f4387e26ff81587e989d8b"
+    },
+    "extension-4-weeks/validation/editorial-diagnostics.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4f6671f8700f3f9867eda9b4cb81c48498553936"
+    },
+    "extension-4-weeks/validation/numerical-run.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "0df4ef6c09f9b951b998b841e39a964533e4afc5"
+    },
+    "final-assessment/README.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "f178b26166cc253111e9eff891996f1a5f9c0323"
+    },
+    "notebooks/01_first_light_STUDENT.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4cae4c60d9ae48a7ab1256fd2ebc12f92efe21f6"
+    },
+    "notebooks/02_reading_the_land_STUDENT.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "e356ccc4809b6062fb6370ad34b58ef37f65e696"
+    },
+    "notebooks/03_melissa_and_shoreline_STUDENT.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9a8234106d0461bf6c13f4945c66960e7ce688de"
+    },
+    "notebooks/04_heat_machines_prediction_STUDENT.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "00122335cbc89ae090860697d47670100b7f345b"
+    },
+    "notebooks/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5a71de44fa91f73239e2aa3a3e09febfc2ce81544e6c263c1d4bf8c6c2118059"
+    },
+    "python/eo_course.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "6eb69b5efd4d6f1b2e0a3039beeef437180c41ec"
+    },
+    "requirements-lock.txt": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9a49c541962b1f67cf4e93b9e89cefe633fb0023"
+    },
+    "requirements.txt": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "8e4444778e55764302cb8a70b5b033f82eea632e"
+    },
+    "scripts/run_notebook_plain.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "35cd078fe1ac49c37e84844421b33c382c718298"
+    },
+    "scripts/validate_extension.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "659ac86b668fe9be0d97643302cb30a59387c2c1"
+    },
+    "tests/test_course.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "761b8a5a5bedf94e55a36ddd8e254485842de828"
+    },
+    "ATTRIBUTION.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d65e8cf695ff02ddcd9f33ddd06d3db6bfdec44fddca0947a6829d610decd33f"
+    },
+    "CONTRIBUTING.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b79eead2c2c4a85ee39ca46ddf07c3e77cb18e344c0c37c27f4129966beb1a8b"
+    },
+    "assets/diagram-credit.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9b10cdc7c08b6ffe202eae6c65a87ff43f5cb0eba42c5aea420a4eac44f90b07"
+    },
+    "field-course/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e0cfde994d66ef1ceac857098d2e14d29116ad27769f447a9e615e52015d4310"
+    },
+    "field-course/decision.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c579a93a65a0aafa6e40e389db511736ae0dd3db8466671c1e97485acd3b3742"
+    },
+    "field-course/lab-sheet.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "94ee22ac0a5181fc969302e7b14c898b073f9f4b4c19bace7d17c1fba30cb0fb"
+    },
+    "field-course/practice.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "311ea22e5aae9913b2c89e5b82d9295fa49eb6a2babd7a7d13ff125c76e083f5"
+    },
+    "field-course/practice.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c5a1fa3a0e2c65dd2832782485736548ae6bbc2afd22e360dedfeed11a2bf74c"
+    },
+    "verify_book.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1be2e5e30f8d2b9455f133be423641c3105a23a433d6228cc86b16570cfabdb5"
+    }
+  }
+}

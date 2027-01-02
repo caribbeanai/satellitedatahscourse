@@ -60,4 +60,6 @@ flowchart TD
     F --> G["Report errors, latency sensitivity and limits"]
 ```
 
+[<img src="../../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/caribbeanai/satellitedatahscourse"/>](https://github.com/caribbeanai/satellitedatahscourse)
+
 Inspecting test outcomes repeatedly can turn them into development data.
